@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Kegiatan Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Website Informasi Kegiatan Sekolah</h1>
+            <p>Proses pembelajaran, eskul, pembiasaan harian, dan prestasi sekolah.</p>
+        </div>
+
+        <nav class="navbar">
+            <ul class="menu">
+                <li><a href="#pembelajaran">Pembelajaran</a></li>
+                <li><a href="#eskul">Eskul</a></li>
+                <li><a href="#pembiasaan">Pembiasaan Harian</a></li>
+                <li><a href="#prestasi">Prestasi</a></li>
+                <li><a href="#event-sekolah">Event sekolah</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pembuka-kegiatan" id="beranda">
+        <div class="pembuka-teks">
+            <h2>Selamat Datang di Portal Kegiatan Sekolah</h2>
+            <p>Setiap siswa memiliki potensi unik yang perlu diasah melalui wadah yang tepat. Kami percaya bahwa pendidikan terbaik tidak hanya terjadi di dalam ruang kelas, tetapi juga melalui pengalaman nyata yang membentuk karakter, kreativitas, dan kepedulian sosial.</p>
+            <p>Di halaman kegiatan sekolah ini, kamu dapat menjelajahi berbagai program pembelajaran inovatif, kegiatan ekstrakurikuler yang beragam, pembiasaan harian untuk menanamkan nilai-nilai positif, hingga catatan capaian prestasi membanggakan yang telah diraih oleh para siswa. Mari temukan minatmu, kembangkan bakatmu, dan jadilah bagian dari cerita sukses sekolah kita!</p>
+            <a href="#eventContainer" class="btn-kegiatan">Lihat Semua Kegiatan</a>
+        </div>
+    </section>
+
+    <section class="bagian-kegiatan" id="pembelajaran">
+        <h2>Pembelajaran</h2>
+        <p>Siswa mengikuti rangkaian aktivitas akademik seperti praktikum laboratorium, tugas proyek, latihan soal, dan bimbingan belajar.</p>
+        <div id="gridPembelajaran" class="event-grid"></div>
+    </section>
+
+    <section class="bagian-kegiatan" id="eskul">
+        <h2>Eskul</h2>
+        <p>Kegiatan pengembangan diri di sekolah seperti olahraga, rohis, seni, pramuka, dan organisasi kepemimpinan.</p>
+        <div id="gridEskul" class="event-grid"></div>
+    </section>
+
+    <section class="bagian-kegiatan" id="pembiasaan">
+        <h2>Pembiasaan Harian</h2>
+        <p>Rutinitas pagi untuk menanamkan karakter religius, kedisiplinan, kepedulian lingkungan, dan kesantunan melalui doa pagi, literasi, kebersihan kelas, apel pagi, serta budaya 5S.</p>
+        <div id="gridPembiasaan" class="event-grid"></div>
+    </section>
+
+    <section class="bagian-kegiatan" id="prestasi">
+        <h2>Prestasi Sekolah</h2>
+        <p>Capaian kemenangan siswa di bidang akademik, riset, olahraga, seni, dan inovasi yang membanggakan sekolah.</p>
+        <div id="gridPrestasi" class="event-grid"></div>
+    </section>
+
+    <section class="bagian-kegiatan" id="event-sekolah">
+      <h2>Event Sekolah</h2>
+      <p>Informasi jadwal, lokasi tempat pelaksanaan event sekolah, dan tiket masuk acara.</p>
+      <div id="gridEvent" class="event-grid"></div>
+</section>
+
+    <main class="container">
+        <h2 class="judul-cari">Cari &amp; Filter Kegiatan</h2>
+        <section class="control-panel">
+
+            //kolom pencarian nama kegiatan dan katagori
+            <input type="text" id="searchInput" placeholder="Cari nama kegiatan sekolah.....">
+
+            //fitur kegiatan
+            <select id="categoryFilter">
+                <option value="all">Semua kategori</option>
+                <option value="pembelajaran">Pembelajaran</option>
+                <option value="eskul">Eskul</option>
+                <option value="pembiasaan">Pembiasaan</option>
+                <option value="prestasi">Prestasi</option>
+                <option value="event">Event sekolah</option>
+            </select>
+        </section>
+        <div id="eventContainer" class="event-grid"></div>
+    </main>
+
+    <footer>
+        <p>&copy; Website Informasi Kegiatan Sekolah</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
